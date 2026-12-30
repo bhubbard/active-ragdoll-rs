@@ -766,7 +766,150 @@
       color: var(--color-accent-cyan, var(--accent, #06b6d4));
     }
   </style>
-  <script src="https://docs.hubbardlabs.com/assets/hubbardlabs-chrome.js" defer></script>
+<style id="hl-header-style">
+  .hl-hdr {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    border-bottom: 1px solid #262626;
+    background: rgba(10, 10, 10, 0.88);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hl-hdr *, .hl-hdr *::before, .hl-hdr *::after,
+  .hl-crumbbar *, .hl-crumbbar *::before, .hl-crumbbar *::after,
+  .hl-ft *, .hl-ft *::before, .hl-ft *::after {
+    box-sizing: border-box;
+  }
+  .hl-hdr a, .hl-crumbbar a, .hl-ft a { color: inherit; text-decoration: none; }
+  .hl-wrap {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 clamp(16px, 4vw, 48px);
+  }
+  .hl-row {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .hl-brand { display: inline-flex; align-items: center; gap: 12px; }
+  .hl-mark {
+    width: 32px;
+    height: 32px;
+    background: #ffffff;
+    color: #0a0a0a;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: -0.04em;
+    flex: none;
+    transition: background-color 0.2s;
+  }
+  .hl-brand:hover .hl-mark { background: #60a5fa; }
+  .hl-meta { display: flex; flex-direction: column; line-height: 1.2; }
+  .hl-name { font-weight: 800; font-size: 13px; letter-spacing: -0.02em; color: #ffffff; }
+  .hl-sub {
+    font: 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #9ca3af;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .hl-desk { display: flex; align-items: center; gap: 4px; }
+  .hl-nl {
+    font: 500 12.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #9ca3af;
+    padding: 8px 11px;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+    white-space: nowrap;
+  }
+  .hl-nl:hover { color: #ffffff; }
+  .hl-mobile { display: none; position: relative; }
+  .hl-mobile summary {
+    list-style: none;
+    cursor: pointer;
+    font: 500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #ffffff;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 8px 10px;
+    border: 1px solid #262626;
+  }
+  .hl-mobile summary::-webkit-details-marker { display: none; }
+  .hl-mpanel {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 210px;
+    background: #0a0a0a;
+    border: 1px solid #262626;
+    padding: 8px;
+    display: grid;
+    gap: 2px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+    z-index: 10000;
+  }
+  .hl-mpanel a {
+    display: block;
+    padding: 9px 10px;
+    font: 500 12.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #9ca3af;
+  }
+  .hl-mpanel a:hover { color: #ffffff; background: #121212; }
+  .hl-crumbbar {
+    background: #121212;
+    border-bottom: 1px solid #262626;
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .hl-crumbrow {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 12px;
+    color: #9ca3af;
+  }
+  .hl-crumbs { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .hl-crumbs a:hover { color: #ffffff; }
+  .hl-sep { color: #52525b; }
+  .hl-curr { color: #ffffff; font-weight: 600; }
+  .hl-actions { display: flex; align-items: center; gap: 14px; }
+  .hl-actions a:hover { color: #60a5fa; }
+  .hl-ft {
+    background: #0a0a0a;
+    border-top: 1px solid #262626;
+    color: #9ca3af;
+    font: 12px/1.6 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    margin-top: 64px;
+  }
+  .hl-ft-row {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .hl-ft strong { color: #ffffff; font-weight: 600; }
+  .hl-ft-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  .hl-ft-links a:hover { color: #60a5fa; }
+  @media (max-width: 820px) {
+    .hl-desk { display: none; }
+    .hl-mobile { display: block; }
+  }
+</style>
 </head>
 <body>
 
@@ -774,114 +917,56 @@
     <!-- =============================================================
        SITE HEADER (SYNCED WITH BRANDONHUBBARD.COM)
        ============================================================= -->
-  <header class="site-header" id="topHeader">
-    <div class="header-content">
-      <a href="https://brandonhubbard.com/" class="brand-link">
-        <div class="bh-square-logo">
-          <span>BH</span>
-        </div>
-        <div class="brand-text">
-          <span class="brand-name">BRANDON HUBBARD</span>
-          <span class="brand-title">Senior Web Developer</span>
-        </div>
-      </a>
-
-      <div class="nav-controls">
-        <nav class="desktop-nav">
-          <a href="https://brandonhubbard.com/" class="nav-link">01. Home</a>
-          <a href="https://brandonhubbard.com/branding" class="nav-link">02. Branding</a>
-          <a href="https://brandonhubbard.com/blog" class="nav-link">03. Blog</a>
-          <a href="https://brandonhubbard.com/contact" class="nav-link">04. Contact</a>
-          <a href="https://webtools.brandonhubbard.com/" class="nav-link" target="_blank" rel="noopener noreferrer">05. Tools</a>
-          <a href="https://hubbardlabs.com/" class="nav-link active">06. Code</a>
-        </nav>
-
-        <!-- Cmd+K Search Trigger -->
-        <button type="button" class="header-search-btn" id="openSearchBtn" aria-label="Search open source repositories">
-          <div class="search-btn-content">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <span>SEARCH REPOS...</span>
-          </div>
-          <span class="kbd-tag"><span id="metaKey">⌘</span>K</span>
-        </button>
-
-        <button type="button" class="mobile-search-btn" id="openSearchMobileBtn" aria-label="Search repositories">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </button>
-
-        <!-- Theme Switcher Toggle -->
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle Light/Dark Theme">
-          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation menu">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
-      </div>
+  <header class="hl-hdr">
+  <div class="hl-wrap hl-row">
+    <a href="https://hubbardlabs.com/" class="hl-brand">
+      <span class="hl-mark" aria-hidden="true">HL</span>
+      <span class="hl-meta">
+        <span class="hl-name">HUBBARD LABS</span>
+        <span class="hl-sub">Docs &amp; Demos</span>
+      </span>
+    </a>
+    <nav class="hl-desk" aria-label="Hubbard Labs">
+      <a href="https://hubbardlabs.com/" class="hl-nl">Home</a>
+      <a href="https://hubbardlabs.com/projects/" class="hl-nl">Projects</a>
+      <a href="https://hubbardlabs.com/topics/" class="hl-nl">Topics</a>
+      <a href="https://docs.hubbardlabs.com/" class="hl-nl">Docs</a>
+      <a href="https://github.com/bhubbard/active-ragdoll-rs" class="hl-nl" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+    <details class="hl-mobile">
+      <summary>Menu</summary>
+      <nav class="hl-mpanel" aria-label="Mobile">
+        <a href="https://hubbardlabs.com/">Home</a>
+        <a href="https://hubbardlabs.com/projects/">Projects</a>
+        <a href="https://hubbardlabs.com/topics/">Topics</a>
+        <a href="https://docs.hubbardlabs.com/">Docs &amp; Demos</a>
+        <a href="https://github.com/bhubbard/active-ragdoll-rs" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="hl-crumbbar">
+  <div class="hl-wrap hl-crumbrow">
+    <nav class="hl-crumbs" aria-label="Breadcrumb">
+      <a href="https://hubbardlabs.com/">Hubbard Labs</a>
+      <span class="hl-sep">/</span>
+      <a href="https://hubbardlabs.com/projects/">Projects</a>
+      <span class="hl-sep">/</span>
+      <a href="https://hubbardlabs.com/projects/active-ragdoll-rs/">active-ragdoll-rs</a>
+      <span class="hl-sep">/</span>
+      <span class="hl-curr">Docs</span>
+    </nav>
+    <div class="hl-actions">
+      <a href="https://hubbardlabs.com/projects/active-ragdoll-rs/">Project Page</a>
+      <a href="https://github.com/bhubbard/active-ragdoll-rs" target="_blank" rel="noopener">Source ↗</a>
     </div>
-
-    <!-- Mobile Dropdown Navigation -->
-    <div id="mobile-nav" class="mobile-nav">
-      <button type="button" class="mobile-nav-search-btn" id="mobileNavSearchBtn">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <span>Search Repositories (⌘K)</span>
-      </button>
-      <a href="https://brandonhubbard.com/" class="mobile-nav-link">01. Home</a>
-      <a href="https://brandonhubbard.com/branding" class="mobile-nav-link">02. Branding</a>
-      <a href="https://brandonhubbard.com/blog" class="mobile-nav-link">03. Blog</a>
-      <a href="https://brandonhubbard.com/contact" class="mobile-nav-link">04. Contact</a>
-      <a href="https://webtools.brandonhubbard.com/" class="mobile-nav-link" target="_blank" rel="noopener noreferrer">05. Tools</a>
-      <a href="https://hubbardlabs.com/" class="mobile-nav-link active">06. Code</a>
-    </div>
-  </header>
+  </div>
+</div>
 
   <!-- =============================================================
        PROJECT SUBMENU (DEDICATED STICKY PROJECT SUB-BAR)
        ============================================================= -->
-  <div class="project-subnav" id="projectSubnav">
-    <div class="subnav-inner">
-      <div class="subnav-breadcrumbs">
-        <a href="https://brandonhubbard.com/" class="subnav-crumb">Home</a>
-        <span class="subnav-sep">&gt;</span>
-        <a href="https://hubbardlabs.com/" class="subnav-crumb">Code</a>
-        <span class="subnav-sep">&gt;</span>
-        <span class="subnav-current">active-ragdoll-rs</span>
-        <span class="subnav-badge">CRATE v0.1.0</span>
-      </div>
-
-      <nav class="subnav-menu">
-        <a href="#overview" class="subnav-link active">Overview</a>
-        <a href="#sandbox" class="subnav-link">3D Sandbox</a>
-        <a href="#architecture" class="subnav-link">Architecture</a>
-        <a href="#benchmarks" class="subnav-link">Benchmarks</a>
-        <a href="#quickstart" class="subnav-link">Quickstart</a>
-        <a href="https://github.com/bhubbard/active-ragdoll-rs" target="_blank" rel="noopener noreferrer" class="subnav-link github-link"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>GitHub ↗</a>
-      </nav>
-    </div>
-  </div>
+  
 
   <!-- Hero Section -->
       <section class="hero bh-minimal-hero" id="overview">
