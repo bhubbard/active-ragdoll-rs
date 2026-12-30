@@ -766,6 +766,7 @@
       color: var(--color-accent-cyan, var(--accent, #06b6d4));
     }
   </style>
+  <script src="https://docs.hubbardlabs.com/assets/hubbardlabs-chrome.js" defer></script>
 </head>
 <body>
 
@@ -792,7 +793,7 @@
           <a href="https://brandonhubbard.com/blog" class="nav-link">03. Blog</a>
           <a href="https://brandonhubbard.com/contact" class="nav-link">04. Contact</a>
           <a href="https://webtools.brandonhubbard.com/" class="nav-link" target="_blank" rel="noopener noreferrer">05. Tools</a>
-          <a href="https://code.brandonhubbard.com/" class="nav-link active">06. Code</a>
+          <a href="https://hubbardlabs.com/" class="nav-link active">06. Code</a>
         </nav>
 
         <!-- Cmd+K Search Trigger -->
@@ -853,7 +854,7 @@
       <a href="https://brandonhubbard.com/blog" class="mobile-nav-link">03. Blog</a>
       <a href="https://brandonhubbard.com/contact" class="mobile-nav-link">04. Contact</a>
       <a href="https://webtools.brandonhubbard.com/" class="mobile-nav-link" target="_blank" rel="noopener noreferrer">05. Tools</a>
-      <a href="https://code.brandonhubbard.com/" class="mobile-nav-link active">06. Code</a>
+      <a href="https://hubbardlabs.com/" class="mobile-nav-link active">06. Code</a>
     </div>
   </header>
 
@@ -865,7 +866,7 @@
       <div class="subnav-breadcrumbs">
         <a href="https://brandonhubbard.com/" class="subnav-crumb">Home</a>
         <span class="subnav-sep">&gt;</span>
-        <a href="https://code.brandonhubbard.com/" class="subnav-crumb">Code</a>
+        <a href="https://hubbardlabs.com/" class="subnav-crumb">Code</a>
         <span class="subnav-sep">&gt;</span>
         <span class="subnav-current">active-ragdoll-rs</span>
         <span class="subnav-badge">CRATE v0.1.0</span>
@@ -1429,54 +1430,54 @@ fn main() -> Result<()> {
 
     // ─── Command+K Search Modal Engine & Catalog ─────────────────
     const GITHUB_PAGES_MAP = {
-      "active-ragdoll-rs": "https://code.brandonhubbard.com/active-ragdoll-rs/",
-      "aesir-utils-rs": "https://code.brandonhubbard.com/aesir-utils-rs/",
-      "apfel-rs": "https://code.brandonhubbard.com/apfel-rs/",
-      "astro-client-directive-ai": "https://code.brandonhubbard.com/astro-client-directive-ai/",
-      "astro-dev-audit-nano": "https://code.brandonhubbard.com/astro-dev-audit-nano/",
-      "astro-dev-broken-anchor-healer": "https://code.brandonhubbard.com/astro-dev-broken-anchor-healer/",
-      "astro-dev-content-linter": "https://code.brandonhubbard.com/astro-dev-content-linter/",
-      "astro-dev-copy-optimizer": "https://code.brandonhubbard.com/astro-dev-copy-optimizer/",
-      "astro-dev-i18n-coverage": "https://code.brandonhubbard.com/astro-dev-i18n-coverage/",
-      "astro-dev-island-hydration-advisor": "https://code.brandonhubbard.com/astro-dev-island-hydration-advisor/",
-      "astro-dev-mock-generator": "https://code.brandonhubbard.com/astro-dev-mock-generator/",
-      "astro-dev-schema-scaffolder": "https://code.brandonhubbard.com/astro-dev-schema-scaffolder/",
-      "astro-og-smart-crop": "https://code.brandonhubbard.com/astro-og-smart-crop/",
-      "astro-prefetch-ai-brief": "https://code.brandonhubbard.com/astro-prefetch-ai-brief/",
-      "astro-rehype-nano-code": "https://code.brandonhubbard.com/astro-rehype-nano-code/",
-      "astro-schema-ld-verifier": "https://code.brandonhubbard.com/astro-schema-ld-verifier/",
-      "bhubbard.github.io": "https://code.brandonhubbard.com/",
-      "bullet3-rs": "https://code.brandonhubbard.com/bullet3-rs/",
-      "clippy-cf-reporter": "https://code.brandonhubbard.com/clippy-cf-reporter/",
-      "defy-rs": "https://code.brandonhubbard.com/defy-rs/",
-      "detour-crowd-rs": "https://code.brandonhubbard.com/detour-crowd-rs/",
-      "dialogger-rs": "https://code.brandonhubbard.com/dialogger-rs/",
-      "flareguard": "https://code.brandonhubbard.com/flareguard/",
-      "flarelint": "https://code.brandonhubbard.com/flarelint/",
-      "flareops": "https://code.brandonhubbard.com/flareops/",
-      "flareperf": "https://code.brandonhubbard.com/flareperf/",
-      "gambetta-netcode-rs": "https://code.brandonhubbard.com/gambetta-netcode-rs/",
-      "godot-rs": "https://code.brandonhubbard.com/godot-rs/",
-      "hyperframes-rs": "https://code.brandonhubbard.com/hyperframes-rs/",
-      "minimal-hud-rs": "https://code.brandonhubbard.com/minimal-hud-rs/",
-      "npwd-rs": "https://code.brandonhubbard.com/npwd-rs/",
-      "openrw-rs": "https://code.brandonhubbard.com/openrw-rs/",
-      "poormans-camera-rs": "https://code.brandonhubbard.com/poormans-camera-rs/",
-      "radial-menu-rs": "https://code.brandonhubbard.com/radial-menu-rs/",
-      "sdf-math-rs": "https://code.brandonhubbard.com/sdf-math-rs/",
-      "sfxr-rs": "https://code.brandonhubbard.com/sfxr-rs/",
-      "simplecar2-rs": "https://code.brandonhubbard.com/simplecar2-rs/",
-      "sumo-rs": "https://code.brandonhubbard.com/sumo-rs/",
-      "tactical-ai-rs": "https://code.brandonhubbard.com/tactical-ai-rs/",
+      "active-ragdoll-rs": "https://docs.hubbardlabs.com/active-ragdoll-rs/",
+      "aesir-utils-rs": "https://docs.hubbardlabs.com/aesir-utils-rs/",
+      "apfel-rs": "https://docs.hubbardlabs.com/apfel-rs/",
+      "astro-client-directive-ai": "https://docs.hubbardlabs.com/astro-client-directive-ai/",
+      "astro-dev-audit-nano": "https://docs.hubbardlabs.com/astro-dev-audit-nano/",
+      "astro-dev-broken-anchor-healer": "https://docs.hubbardlabs.com/astro-dev-broken-anchor-healer/",
+      "astro-dev-content-linter": "https://docs.hubbardlabs.com/astro-dev-content-linter/",
+      "astro-dev-copy-optimizer": "https://docs.hubbardlabs.com/astro-dev-copy-optimizer/",
+      "astro-dev-i18n-coverage": "https://docs.hubbardlabs.com/astro-dev-i18n-coverage/",
+      "astro-dev-island-hydration-advisor": "https://docs.hubbardlabs.com/astro-dev-island-hydration-advisor/",
+      "astro-dev-mock-generator": "https://docs.hubbardlabs.com/astro-dev-mock-generator/",
+      "astro-dev-schema-scaffolder": "https://docs.hubbardlabs.com/astro-dev-schema-scaffolder/",
+      "astro-og-smart-crop": "https://docs.hubbardlabs.com/astro-og-smart-crop/",
+      "astro-prefetch-ai-brief": "https://docs.hubbardlabs.com/astro-prefetch-ai-brief/",
+      "astro-rehype-nano-code": "https://docs.hubbardlabs.com/astro-rehype-nano-code/",
+      "astro-schema-ld-verifier": "https://docs.hubbardlabs.com/astro-schema-ld-verifier/",
+      "bhubbard.github.io": "https://hubbardlabs.com/",
+      "bullet3-rs": "https://docs.hubbardlabs.com/bullet3-rs/",
+      "clippy-cf-reporter": "https://docs.hubbardlabs.com/clippy-cf-reporter/",
+      "defy-rs": "https://docs.hubbardlabs.com/defy-rs/",
+      "detour-crowd-rs": "https://docs.hubbardlabs.com/detour-crowd-rs/",
+      "dialogger-rs": "https://docs.hubbardlabs.com/dialogger-rs/",
+      "flareguard": "https://docs.hubbardlabs.com/flareguard/",
+      "flarelint": "https://docs.hubbardlabs.com/flarelint/",
+      "flareops": "https://docs.hubbardlabs.com/flareops/",
+      "flareperf": "https://docs.hubbardlabs.com/flareperf/",
+      "gambetta-netcode-rs": "https://docs.hubbardlabs.com/gambetta-netcode-rs/",
+      "godot-rs": "https://docs.hubbardlabs.com/godot-rs/",
+      "hyperframes-rs": "https://docs.hubbardlabs.com/hyperframes-rs/",
+      "minimal-hud-rs": "https://docs.hubbardlabs.com/minimal-hud-rs/",
+      "npwd-rs": "https://docs.hubbardlabs.com/npwd-rs/",
+      "openrw-rs": "https://docs.hubbardlabs.com/openrw-rs/",
+      "poormans-camera-rs": "https://docs.hubbardlabs.com/poormans-camera-rs/",
+      "radial-menu-rs": "https://docs.hubbardlabs.com/radial-menu-rs/",
+      "sdf-math-rs": "https://docs.hubbardlabs.com/sdf-math-rs/",
+      "sfxr-rs": "https://docs.hubbardlabs.com/sfxr-rs/",
+      "simplecar2-rs": "https://docs.hubbardlabs.com/simplecar2-rs/",
+      "sumo-rs": "https://docs.hubbardlabs.com/sumo-rs/",
+      "tactical-ai-rs": "https://docs.hubbardlabs.com/tactical-ai-rs/",
       "talks": "https://talks.brandonhubbard.com/",
-      "tlab-vehicle-physics-rs": "https://code.brandonhubbard.com/tlab-vehicle-physics-rs/",
-      "uxsim-rs": "https://code.brandonhubbard.com/uxsim-rs/",
-      "vhud-rs": "https://code.brandonhubbard.com/vhud-rs/",
-      "video-use-rs": "https://code.brandonhubbard.com/video-use-rs/",
-      "vite-plus-commitlint": "https://code.brandonhubbard.com/vite-plus-commitlint/",
-      "vite-plus-kumo-ui": "https://code.brandonhubbard.com/vite-plus-kumo-ui/",
-      "vite-plus-wrangler": "https://code.brandonhubbard.com/vite-plus-wrangler/",
-      "zev-rs": "https://code.brandonhubbard.com/zev-rs/"
+      "tlab-vehicle-physics-rs": "https://docs.hubbardlabs.com/tlab-vehicle-physics-rs/",
+      "uxsim-rs": "https://docs.hubbardlabs.com/uxsim-rs/",
+      "vhud-rs": "https://docs.hubbardlabs.com/vhud-rs/",
+      "video-use-rs": "https://docs.hubbardlabs.com/video-use-rs/",
+      "vite-plus-commitlint": "https://docs.hubbardlabs.com/vite-plus-commitlint/",
+      "vite-plus-kumo-ui": "https://docs.hubbardlabs.com/vite-plus-kumo-ui/",
+      "vite-plus-wrangler": "https://docs.hubbardlabs.com/vite-plus-wrangler/",
+      "zev-rs": "https://docs.hubbardlabs.com/zev-rs/"
     };
 
     const REPOSITORIES = [
@@ -1489,7 +1490,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust", "physics"],
         stars: 0,
         url: "https://github.com/bhubbard/bullet3-rs",
-        docs: "https://code.brandonhubbard.com/bullet3-rs/",
+        docs: "https://docs.hubbardlabs.com/bullet3-rs/",
         install: "cargo add bullet3-rs"
       },
       {
@@ -1500,7 +1501,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust", "physics"],
         stars: 0,
         url: "https://github.com/bhubbard/active-ragdoll-rs",
-        docs: "https://code.brandonhubbard.com/active-ragdoll-rs/",
+        docs: "https://docs.hubbardlabs.com/active-ragdoll-rs/",
         install: "cargo add active-ragdoll-rs"
       },
       {
@@ -1511,7 +1512,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/detour-crowd-rs",
-        docs: "https://code.brandonhubbard.com/detour-crowd-rs/",
+        docs: "https://docs.hubbardlabs.com/detour-crowd-rs/",
         install: "cargo add detour-crowd-rs"
       },
       {
@@ -1522,7 +1523,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust", "physics"],
         stars: 0,
         url: "https://github.com/bhubbard/tlab-vehicle-physics-rs",
-        docs: "https://code.brandonhubbard.com/tlab-vehicle-physics-rs/",
+        docs: "https://docs.hubbardlabs.com/tlab-vehicle-physics-rs/",
         install: "cargo add tlab-vehicle-physics-rs"
       },
       {
@@ -1533,7 +1534,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust", "physics"],
         stars: 0,
         url: "https://github.com/bhubbard/simplecar2-rs",
-        docs: "https://code.brandonhubbard.com/simplecar2-rs/",
+        docs: "https://docs.hubbardlabs.com/simplecar2-rs/",
         install: "cargo add simplecar2-rs"
       },
       {
@@ -1544,7 +1545,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/sumo-rs",
-        docs: "https://code.brandonhubbard.com/sumo-rs/",
+        docs: "https://docs.hubbardlabs.com/sumo-rs/",
         install: "cargo add sumo-rs"
       },
       {
@@ -1555,7 +1556,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/uxsim-rs",
-        docs: "https://code.brandonhubbard.com/uxsim-rs/",
+        docs: "https://docs.hubbardlabs.com/uxsim-rs/",
         install: "cargo add uxsim-rs"
       },
       {
@@ -1566,7 +1567,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/openrw-rs",
-        docs: "https://code.brandonhubbard.com/openrw-rs/",
+        docs: "https://docs.hubbardlabs.com/openrw-rs/",
         install: "cargo add openrw-rs"
       },
       {
@@ -1577,7 +1578,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/godot-rs",
-        docs: "https://code.brandonhubbard.com/godot-rs/",
+        docs: "https://docs.hubbardlabs.com/godot-rs/",
         install: "cargo add godot-rs"
       },
       {
@@ -1588,7 +1589,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust", "ai"],
         stars: 0,
         url: "https://github.com/bhubbard/tactical-ai-rs",
-        docs: "https://code.brandonhubbard.com/tactical-ai-rs/",
+        docs: "https://docs.hubbardlabs.com/tactical-ai-rs/",
         install: "cargo add tactical-ai-rs"
       },
       {
@@ -1599,7 +1600,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/dialogger-rs",
-        docs: "https://code.brandonhubbard.com/dialogger-rs/",
+        docs: "https://docs.hubbardlabs.com/dialogger-rs/",
         install: "cargo add dialogger-rs"
       },
       {
@@ -1610,7 +1611,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/sfxr-rs",
-        docs: "https://code.brandonhubbard.com/sfxr-rs/",
+        docs: "https://docs.hubbardlabs.com/sfxr-rs/",
         install: "cargo add sfxr-rs"
       },
       {
@@ -1621,7 +1622,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/sdf-math-rs",
-        docs: "https://code.brandonhubbard.com/sdf-math-rs/",
+        docs: "https://docs.hubbardlabs.com/sdf-math-rs/",
         install: "cargo add sdf-math-rs"
       },
       {
@@ -1632,7 +1633,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/hyperframes-rs",
-        docs: "https://code.brandonhubbard.com/hyperframes-rs/",
+        docs: "https://docs.hubbardlabs.com/hyperframes-rs/",
         install: "cargo add hyperframes-rs"
       },
       {
@@ -1643,7 +1644,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/gambetta-netcode-rs",
-        docs: "https://code.brandonhubbard.com/gambetta-netcode-rs/",
+        docs: "https://docs.hubbardlabs.com/gambetta-netcode-rs/",
         install: "cargo add gambetta-netcode-rs"
       },
       {
@@ -1654,7 +1655,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/poormans-camera-rs",
-        docs: "https://code.brandonhubbard.com/poormans-camera-rs/",
+        docs: "https://docs.hubbardlabs.com/poormans-camera-rs/",
         install: "cargo add poormans-camera-rs"
       },
       {
@@ -1665,7 +1666,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/minimal-hud-rs",
-        docs: "https://code.brandonhubbard.com/minimal-hud-rs/",
+        docs: "https://docs.hubbardlabs.com/minimal-hud-rs/",
         install: "cargo add minimal-hud-rs"
       },
       {
@@ -1676,7 +1677,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/npwd-rs",
-        docs: "https://code.brandonhubbard.com/npwd-rs/",
+        docs: "https://docs.hubbardlabs.com/npwd-rs/",
         install: "cargo add npwd-rs"
       },
       {
@@ -1687,7 +1688,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/vhud-rs",
-        docs: "https://code.brandonhubbard.com/vhud-rs/",
+        docs: "https://docs.hubbardlabs.com/vhud-rs/",
         install: "cargo add vhud-rs"
       },
       {
@@ -1698,7 +1699,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/radial-menu-rs",
-        docs: "https://code.brandonhubbard.com/radial-menu-rs/",
+        docs: "https://docs.hubbardlabs.com/radial-menu-rs/",
         install: "cargo add radial-menu-rs"
       },
       {
@@ -1709,7 +1710,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/aesir-utils-rs",
-        docs: "https://code.brandonhubbard.com/aesir-utils-rs/",
+        docs: "https://docs.hubbardlabs.com/aesir-utils-rs/",
         install: "cargo add aesir-utils-rs"
       },
       {
@@ -1720,7 +1721,7 @@ fn main() -> Result<()> {
         categories: ["cli", "rust"],
         stars: 0,
         url: "https://github.com/bhubbard/defy-rs",
-        docs: "https://code.brandonhubbard.com/defy-rs/",
+        docs: "https://docs.hubbardlabs.com/defy-rs/",
         install: "cargo add defy-rs"
       },
       // 🚀 Flagship Rust & Local AI Systems
@@ -2489,7 +2490,7 @@ fn main() -> Result<()> {
           // Synchronize catalog with canonical API
     (async function syncApiCatalog() {
       try {
-        const res = await fetch("https://code.brandonhubbard.com/api/projects.json");
+        const res = await fetch("https://docs.hubbardlabs.com/api/projects.json");
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data) && data.length > 0) {
@@ -2584,7 +2585,7 @@ fn main() -> Result<()> {
         // Synchronize catalog with canonical API
     (async function syncApiCatalog() {
       try {
-        const res = await fetch("https://code.brandonhubbard.com/api/projects.json");
+        const res = await fetch("https://docs.hubbardlabs.com/api/projects.json");
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data) && data.length > 0) {
@@ -2633,7 +2634,7 @@ fn main() -> Result<()> {
               if (match) {
                 match.stars = live.stargazers_count || match.stars;
                 if (live.has_pages && !GITHUB_PAGES_MAP[lower]) {
-                  GITHUB_PAGES_MAP[lower] = "https://code.brandonhubbard.com/" + live.name + "/";
+                  GITHUB_PAGES_MAP[lower] = "https://hubbardlabs.com/" + live.name + "/";
                 }
               }
             });
